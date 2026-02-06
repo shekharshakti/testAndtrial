@@ -1,7 +1,11 @@
 import axios from 'axios';
 
+// Use Vite env var `VITE_API_BASE_URL` (set in Render or .env) for production.
+// Fallback to '/api' for local development (Vite proxy).
+const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api';
+
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: API_BASE,
   headers: {
     'Content-Type': 'application/json',
   },
