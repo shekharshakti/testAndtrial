@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: todo-backend
+
+  data:
+    mongodb:
+      uri: mongodb+srv://shekharrajput7050:7050382908@cluster0.hrlfj3h.mongodb.net/tododb?appName=Cluster0
+      database: tododb
+
+app:
+  jwt:
+    secret: Y2hhbmdlLXRoaXMtdG8tYS1sb25nLXNlY3VyZS1yYW5kb20tc2VjcmV0LWtleS1mb3ItcHJvZHVjdGlvbg==
+    expiration-ms: 86400000  # 24 hours
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    org.springframework.security: DEBUG
